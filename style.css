@@ -1,0 +1,119 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+}
+
+/* =========================
+   TITLE
+========================= */
+.title {
+  margin-top: 40px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 50px;
+}
+
+/* =========================
+   CARD (Monthsary)
+========================= */
+.card {
+  width: 200px;
+  height: 200px;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  padding: 15px;
+  cursor: pointer;
+
+  /* Glass effect */
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+
+  transition: all 0.3s ease;
+  opacity: 0.5;
+}
+
+/* Unlocked cards */
+.card.unlocked {
+  opacity: 1;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 40px rgba(255, 105, 180, 0.2);
+  border: 1px solid rgba(255, 105, 180, 0.4);
+}
+
+/* Locked state */
+.card.locked {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+
+/* Text inside card */
+.card {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+  .card {
+    width: 140px;
+    height: 140px;
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 20px;
+    gap: 15px;
+  }
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  opacity: 0.8;
+  margin: 5px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.6;
+}

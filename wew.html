@@ -1,0 +1,228 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAAHHAHAHA</title>
+    <style>
+        /* --- General Styles --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5; /* Lavender Blush */
+            color: #555;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        h1, h2 {
+            color: #d63384; /* Deep Pink */
+        }
+
+        /* --- Hero Section --- */
+        header {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            padding: 100px 20px;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            animation: fadeIn 2s ease-in;
+        }
+
+        /* --- Message Section --- */
+        .message-section {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            margin-top: -30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .message-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #666;
+        }
+
+        /* --- Photo Gallery --- */
+        .gallery {
+            padding: 60px 20px;
+            background-color: #fff0f5;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* --- Memories Section --- */
+        .memories {
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .memory-item {
+            border-left: 4px solid #d63384;
+            background: #fff5f8;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+            text-align: left;
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* --- Footer --- */
+        footer {
+            padding: 40px;
+            background-color: #d63384;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Floating Hearts Background */
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .heart {
+            position: absolute;
+            bottom: -100px;
+            color: rgba(255, 182, 193, 0.5);
+            font-size: 20px;
+            animation: floatUp 10s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .message-section { margin-top: 0; border-radius: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-bg" id="hearts-container"><div class="heart" style="left: 20.4335vw; animation-duration: 5.94422s;">❤️</div><div class="heart" style="left: 52.5586vw; animation-duration: 5.04335s;">❤️</div><div class="heart" style="left: 34.0491vw; animation-duration: 6.2182s;">❤️</div><div class="heart" style="left: 19.1826vw; animation-duration: 5.01116s;">❤️</div><div class="heart" style="left: 93.0282vw; animation-duration: 7.57988s;">❤️</div><div class="heart" style="left: 86.4998vw; animation-duration: 7.18887s;">❤️</div><div class="heart" style="left: 56.461vw; animation-duration: 7.49832s;">❤️</div><div class="heart" style="left: 85.6338vw; animation-duration: 5.1417s;">❤️</div><div class="heart" style="left: 80.8196vw; animation-duration: 6.23646s;">❤️</div><div class="heart" style="left: 33.9583vw; animation-duration: 6.38316s;">❤️</div><div class="heart" style="left: 31.22vw; animation-duration: 5.84515s;">❤️</div><div class="heart" style="left: 55.3046vw; animation-duration: 7.82939s;">❤️</div><div class="heart" style="left: 65.6222vw; animation-duration: 6.11469s;">❤️</div><div class="heart" style="left: 1.41581vw; animation-duration: 7.46693s;">❤️</div><div class="heart" style="left: 77.3857vw; animation-duration: 6.00967s;">❤️</div><div class="heart" style="left: 16.63vw; animation-duration: 7.85923s;">❤️</div></div>
+
+    <header>
+        <h1>For My Kaaway sa tanang butang ❤️</h1>
+    </header>
+
+    <section class="message-section">
+        <h2>My Heart for You</h2>
+        <p class="message-text">
+            I wanted to create a little corner of the internet just for you. 
+            <br><br>
+            You make my life so much brighter and happier just by being in it. Every day with you is a gift, and I am so incredibly grateful for your love, your kindness, and your beautiful smile. Thank you for being my best friend and my love.
+        </p>
+    </section>
+
+    <section class="gallery">
+        <h2>Our Photos</h2>
+        <div class="gallery-grid">
+            <!-- Replace 'src' with your actual image links or file names -->
+            <div class="photo-card">
+                <img src="image/photo1.jpeg" alt="Photo 1">
+            </div>
+            <div class="photo-card">
+                <img src="image/photo2.jpeg" alt="Photo 2">
+            </div>
+            <div class="photo-card">
+                <img src="image/photo3.jpeg" alt="Photo 3">
+            </div>
+            <div class="photo-card">
+                <img src="image/photo4.jpeg" alt="Photo 4">
+            </div>
+            <div class="photo-card">
+                <img src="image/photo5.jpeg" alt="Photo 5">
+            </div>
+            <div class="photo-card">
+                <img src="image/photo6.jpeg" alt="Photo 6">
+            </div>
+        </div>
+        
+    </section>
+
+    <section class="memories">
+        <h2>Our Memories</h2>
+        <div class="memory-item">
+            <strong>Our First Date:</strong> Simple ra kaayo sumangil kog hulam sa saimong sash dala nalang sab pod date2(corny ko).
+        </div>
+        <div class="memory-item">
+            <strong>That Trip to the Beach:</strong> Is very memorable for me after we went from the chruch hinay ray uwan na murag dita gusto palaagon kay kiat ta erzHAHAHAHAH.
+        </div>
+        <div class="memory-item">
+            <strong>Just Being Us:</strong> My favorite moments are the quiet ones where we just talk about everything.
+        </div>
+    </section>
+
+    <footer>
+        Made with love just for you.
+    </footer>
+
+    <script>
+        // Simple script to create floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 5 + 's';
+            document.getElementById('hearts-container').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+        }
+        setInterval(createHeart, 500);
+    </script>
+
+</body>
+</html>
